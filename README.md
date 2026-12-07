@@ -40,6 +40,7 @@ The root [`AGENTS.md`](./AGENTS.md) contains core operational guidelines, indepe
 | **[best-practice-research](./skills/best-practice-research)** | Source-backed best-practice research combining official external evidence and repo-local facts. |
 | **[code-review](./skills/code-review)** | Comprehensive code review assessing quality, security, and maintainability with severity-rated feedback. |
 | **[deep-interview](./skills/deep-interview)** | Intent-first requirements interview with high-value questions before planning or implementation to prevent scope drift. |
+| **[extract-taste](./skills/extract-taste)** | Turn visual references into an editable taste canvas with measured palettes, typography, layout, components, and motion. |
 | **[init-harness](./skills/init-harness)** | Centralized workflow harness router for phase contracts, planning shapes, TDD, and QA rules. |
 | **[optimize-performance](./skills/optimize-performance)** | Evaluator-gated performance workflow with reproducible baselines, bounded hypotheses, reversible changes, and regression evidence. |
 | **[plan](./skills/plan)** | Native planning workflow supporting general, consensus, and strict high-risk modes. |
@@ -97,6 +98,7 @@ skills/
     ├── best-practice-research/
     ├── code-review/
     ├── deep-interview/
+    ├── extract-taste/
     ├── init-harness/
     ├── optimize-performance/
     ├── plan/
