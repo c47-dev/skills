@@ -43,6 +43,7 @@ The root [`AGENTS.md`](./AGENTS.md) contains core operational guidelines, indepe
 | **[init-harness](./skills/init-harness)** | Centralized workflow harness router for phase contracts, planning shapes, TDD, and QA rules. |
 | **[optimize-performance](./skills/optimize-performance)** | Evaluator-gated performance workflow with reproducible baselines, bounded hypotheses, reversible changes, and regression evidence. |
 | **[plan](./skills/plan)** | Native planning workflow supporting general, consensus, and strict high-risk modes. |
+| **[product-prototype-video](./skills/product-prototype-video)** | Build and record MP4 prototypes from the actual product candidate, then inspect and deliver the requested interaction views. |
 | **[qa-execute](./skills/qa-execute)** | Execute frozen QA manifests with minimal context, machine-checked assertions, and evidence-only reporting. |
 | **[skill](./skills/skill)** | Local Codex skill lifecycle management (listing, inspecting, creating, editing, validating, and backing up skill folders). |
 
